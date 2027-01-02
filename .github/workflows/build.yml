@@ -7,7 +7,7 @@ on:
 env:
   OBICO_REPO: TheSpaghettiDetective/obico-server
   OBICO_BRANCH: release
-  OBICO_REF: 49d1f0d682f362831631d696ca69300f309dc592
+  OBICO_REF: 423e0b93721cc75b0c6ced74f9e1ebb73bf0af3f
 
 jobs:
   build-backend:
